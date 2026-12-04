@@ -1,4 +1,4 @@
 # Term Assignment
 
-Your Name:
-Your Student Number:
+Your Name: Tyler Lam
+Your Student Number: A01187508
